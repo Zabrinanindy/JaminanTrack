@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">AppTrackingJaminan</string>
+
+    <string name="register">Daftar</string>
+    <string name="login">Masuk</string>
+    <string name="title_register">Daftar Akun</string>
+    <string name="email">Email</string>
+    <string name="retry">Coba Lagi</string>
+    <string name="password">Password</string>
+    <string name="notAcc">Belum punya akun ? </string>
+    <string name="havAcc">Sudah punya akun ? </string>
+    <string name="title_login">Masuk</string>
+    <string name="username">Username</string>
+    <string name="logout">Keluar</string>
+
+    <string name="title_home">Beranda</string>
+    <string name="title_list">Jaminan</string>
+    <string name="title_input">Tambah</string>
+    <string name="title_notif">Notifikasi</string>
+    <string name="title_settings">Pengaturan</string>
+
+    <string name="userName">Zabrina Nindy</string>
+    <string name="userNasabah1">Andika Pratama</string>
+    <string name="jenisAkad1">Murabahah</string>
+    <string name="jatuhTempo">15 Juli 2025</string>
+    <string name="tanggalHariIni">15 Juli 2025</string>
+    <string name="totalJaminan">Total Jaminan</string>
+    <string name="statusAkad1">Aktif</string>
+    <string name="statusAkad2">Akan Jatuh Tempo</string>
+    <string name="statusAkad3">Jatuh Tempo</string>
+    <string name="statusAkad4">Selesai</string>
+
+    <string name="valid_email">Email harus valid</string>
+    <string name="invalid_email">Email tidak valid</string>
+    <string name="invalid_password">Password tidak valid</string>
+    <string name="invalid_user">User tidak ditemukan</string>
+    <string name="error_password">Password tidak boleh kurang dari 8 karakter</string>
+    <string name="user_created">Akun berhasil dibuat</string>
+    <string name="required">Required</string>
+    <string name="login_success">Telah berhasil masuk ke aplikasi</string>
+
+    <string-array name="status">
+        <item>Aktif</item>
+        <item>Akan Jatuh Tempo</item>
+        <item>Jatuh Tempo</item>
+        <item>Selesai</item>
+    </string-array>
+
+    <string-array name="jaminan">
+        <item>BPKB Kendaraan</item>
+        <item>SHM Rumah/Tanah</item>
+        <item>SK Kepegawaian</item>
+        <item>Data Diri (KTP, KK, NPWP)</item>
+    </string-array>
+
+    <string-array name="jenisAkad">
+        <item>Murabahah</item>
+        <item>Musyarakah</item>
+        <item>Ijarah</item>
+    </string-array>
+
+</resources>
